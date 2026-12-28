@@ -9,7 +9,7 @@ const cookieParser = require("cookie-parser");
 const errorHandler = require("./middleware/errorHandler");
 
 
-const PORT = 3500;
+const PORT = process.env.PORT || 3500
 
 app.use(credentials);
 

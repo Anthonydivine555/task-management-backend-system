@@ -1,3 +1,3 @@
-const allowedPriorities = ['high', 'meduim', 'low']
+const allowedPriorities = ['high', 'medium', 'low']
 
 module.exports = allowedPriorities
