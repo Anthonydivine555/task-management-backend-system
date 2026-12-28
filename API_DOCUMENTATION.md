@@ -258,7 +258,7 @@ Creates a new task. Only administrators and managers can create tasks.
 
 **Accepted priority values**
 - `high`
-- `meduim`
+- `medium`
 - `low`
 
 **Success response – 201 Created**
