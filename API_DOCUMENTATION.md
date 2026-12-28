@@ -16,9 +16,7 @@ The API uses JWT-based authentication and role-based authorization to control ac
 
 ## 2. Base URL
 
-`https://your-render-service-url.onrender.com`
-
-Replace this with the actual deployed Render URL.
+`https://task-management-backend-system.onrender.com/`
 
 All endpoints below are relative to the base URL.
 
